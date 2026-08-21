@@ -1,0 +1,125 @@
+# Parousia Attendance Platform
+
+Parousia is a privacy-aware workforce intelligence platform for trusted
+attendance, scheduling, operational visibility, and smart-campus workflows. It
+is designed for employees, managers, HR teams, payroll teams, auditors, and
+platform operators.
+
+> This is the public showcase repository. It contains product documentation and
+> sanitized visuals only. The proprietary application source and deployment
+> configuration are maintained in a separate private repository.
+
+## Product vision
+
+Parousia brings workforce presence into one governed operational layer. The
+platform emphasizes explainable policy decisions, immutable attendance events,
+tenant isolation, accessible user experiences, and human review for sensitive
+or automated decisions.
+
+## Interface preview
+
+![Parousia workforce operations dashboard](docs/images/dashboard-overview.png)
+
+The preview shows the controlled pilot environment: launch readiness,
+operational metrics, platform health, and explicit governance gates.
+
+## Capabilities
+
+- Employee clock-in, clock-out, breaks, and correction workflows
+- Offline-capable mobile attendance with synchronization safeguards
+- Sites, geofences, schedules, policies, grace periods, and exceptions
+- Live manager visibility and approval workflows
+- Append-only attendance evidence and auditable corrections
+- Payroll periods, reports, exports, APIs, and signed webhooks
+- Device, kiosk, and terminal integration boundaries
+- Optional face, liveness, and ANPR workflows behind legal and privacy gates
+- Visitor, parking, emergency mustering, facility, and smart-campus extensions
+- Explainable anomaly review and policy simulation with human authorization
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Employee[Employee mobile] --> API[Parousia API]
+    Operations[Operations web console] --> API
+    Devices[Kiosks and approved devices] --> API
+    API --> Ledger[(Attendance ledger)]
+    API --> Cache[(Cache and queues)]
+    API --> Objects[(Private object storage)]
+    API --> Integrations[Payroll and enterprise integrations]
+    GovernedAI[Governed intelligence services] --> API
+    Audit[Audit and privacy controls] --- API
+```
+
+The initial implementation uses a modular architecture with independently
+deployable web, API, mobile, data, and governed-intelligence boundaries. See
+[the public architecture summary](docs/architecture.md).
+
+## Technology stack
+
+| Area | Technology |
+| --- | --- |
+| Web | Next.js, React, TypeScript |
+| API | NestJS, Fastify, OpenAPI |
+| Mobile | Flutter |
+| Data | PostgreSQL, Redis, S3-compatible object storage |
+| Intelligence boundary | FastAPI, policy-gated model adapters |
+| Packaging | OCI containers with Podman or Docker |
+| Orchestration target | Kubernetes with namespace and network isolation |
+| Security | OIDC, tenant-scoped authorization, append-only audit evidence |
+
+## Installation and usage overview
+
+The public repository is intentionally not an installable distribution. An
+authorized private deployment follows these stages:
+
+1. Provision an isolated identity provider, database, cache, and object store.
+2. Inject credentials through an approved secret manager.
+3. Run database migrations and deploy signed container images.
+4. Configure tenants, sites, people, schedules, and attendance policies.
+5. Validate privacy, security, accessibility, backup, and recovery controls.
+6. Enable attendance capture for a controlled pilot.
+
+Biometric or ANPR processing remains disabled unless its legal, privacy,
+retention, accuracy, and human-review requirements are approved.
+
+## Current status
+
+The platform foundation and controlled local pilot environment are complete.
+Core web, API, database, health, and idempotent attendance-event paths have been
+validated. Production identity, policy approval, mobile workflows, and cloud
+deployment remain staged roadmap work.
+
+## Roadmap
+
+- **Trusted attendance MVP:** mobile capture, offline queue, geofences,
+  exceptions, corrections, and essential reporting
+- **Workforce workflows:** leave, overtime, approvals, notifications, payroll,
+  public APIs, and signed webhooks
+- **Governed devices:** registered-device integrity, kiosks, and terminals
+- **Optional biometrics:** privacy-approved liveness and face workflows
+- **Operational intelligence:** explainable anomaly review and forecasting
+- **Smart campus:** visitors, parking, mustering, facilities, and digital twin
+- **Cloud readiness:** performance, disaster recovery, security, and migration
+  rehearsal
+
+## Privacy and responsible automation
+
+Parousia treats location, identity, employment, and biometric information as
+sensitive data. Risk signals inform review queues; they do not autonomously make
+disciplinary or payroll decisions. Evidence retention, access, and processing
+must follow the applicable jurisdiction and organizational policy.
+
+## Security
+
+Do not report vulnerabilities or disclose personal data in public issues. Read
+[the security policy](SECURITY.md) for private reporting guidance.
+
+## Repository scope
+
+The [public disclosure statement](docs/public-disclosure.md) explains what is
+safe to publish and what remains private.
+
+## Copyright
+
+Copyright © 2026 Mahammad Rafi. All rights reserved. See [LICENSE](LICENSE).
