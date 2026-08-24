@@ -11,21 +11,25 @@ accountable manager decisions.
 - Human-readable rejection explanations
 - Duplicate-submission protection
 - Independent decisions and auditable history
+- In-app request and decision notifications with clear unread state
+- Replay-safe notification creation through a transactional delivery boundary
 - Responsive, keyboard-accessible interaction
 
 ## Governance boundary
 
 An approved request does not automatically alter payroll, attendance evidence,
-or entitlement balances in the current slice. Those effects require approved
-HR rules, jurisdiction-specific policy, production identity, retention,
-notification, and payroll-integration decisions.
+or entitlement balances in the current slice. In-app notifications contain
+workflow status only; external email, SMS, push, and webhook delivery remains
+disabled. Those effects and channels require approved HR rules,
+jurisdiction-specific policy, production identity, consent, retention, and
+payroll-integration decisions.
 
 ## Next workforce slices
 
 - Configurable entitlements, accrual, carry-over, holidays, and partial days
 - Multi-level approval routing, delegation, escalation, and substitution
 - Overtime requests and policy-governed calculation
-- Notifications and calendar effects
+- External notification channels and calendar effects
 - Payroll-period review, locking, variance reports, and controlled exports
 - Versioned public APIs, service accounts, and signed webhook delivery
 
