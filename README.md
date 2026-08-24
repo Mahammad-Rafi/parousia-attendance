@@ -31,6 +31,7 @@ operational metrics, platform health, and explicit governance gates.
 - Live manager visibility and approval workflows
 - Employee leave requests with transparent status history and human decisions
 - Privacy-aware in-app workflow notifications with unread-state controls
+- Employee attendance-correction requests with independent human review
 - Append-only attendance evidence and auditable corrections
 - Payroll periods, reports, exports, APIs, and signed webhooks
 - Device, kiosk, and terminal integration boundaries
@@ -90,9 +91,11 @@ retention, accuracy, and human-review requirements are approved.
 The platform foundation and trusted-attendance pilot are complete. Phase 3 is
 now in progress: leave submissions, manager approval queues, transparent
 decision history, idempotency, audit evidence, and an employee notification
-center are available for controlled testing. External notification delivery,
-entitlement calculations, multi-level routing, payroll effects, production
-identity, and cloud deployment remain governed roadmap work. See the
+center are available for controlled testing. The current slice also adds
+append-only attendance-correction requests and independent manager decisions.
+Missing-punch entry, external notification delivery, entitlement calculations,
+multi-level routing, payroll effects, production identity, and cloud deployment
+remain governed roadmap work. See the
 [public workforce-workflow summary](docs/workforce-workflows.md).
 
 ## Roadmap
@@ -100,8 +103,9 @@ identity, and cloud deployment remain governed roadmap work. See the
 - **Trusted attendance MVP:** mobile capture, offline queue, geofences,
   exceptions, corrections, and essential reporting
 - **Workforce workflows (in progress):** leave submission, human approval, and
-  in-app notifications, followed by overtime, entitlements, external channels,
-  payroll, public APIs, and signed webhooks
+  in-app notifications plus auditable attendance corrections, followed by
+  missing-punch entry, overtime, entitlements, external channels, payroll,
+  public APIs, and signed webhooks
 - **Governed devices:** registered-device integrity, kiosks, and terminals
 - **Optional biometrics:** privacy-approved liveness and face workflows
 - **Operational intelligence:** explainable anomaly review and forecasting
