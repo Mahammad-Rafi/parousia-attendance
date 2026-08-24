@@ -14,6 +14,8 @@ enterprise integrations, and optional intelligence processing.
 - Policies are versioned so calculated outcomes can identify the rules used.
 - Sensitive automation produces explainable review signals and retains human
   authorization.
+- Workforce requests keep current status separate from durable decision and
+  audit history, preserving who decided what and when.
 - Mobile and edge workflows tolerate temporary disconnection and reconcile
   safely.
 
