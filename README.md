@@ -20,8 +20,8 @@ or automated decisions.
 
 ![Parousia workforce operations dashboard](docs/images/dashboard-overview.png)
 
-The preview shows the controlled pilot environment: launch readiness,
-operational metrics, platform health, and explicit governance gates.
+The preview shows the controlled pilot environment: operational metrics,
+workflow notifications, platform health, and explicit governance gates.
 
 ## Capabilities
 
@@ -88,10 +88,13 @@ retention, accuracy, and human-review requirements are approved.
 
 ## Current status
 
-The platform foundation and trusted-attendance pilot are complete. Phase 3 is
-now in progress: leave submissions, manager approval queues, transparent
+The platform foundation and trusted-attendance pilot are complete. The product
+is correctly classified as a **Phase 3 controlled workforce pilot**: leave
+submissions, manager approval queues, transparent
 decision history, idempotency, audit evidence, and an employee notification
-center are available for controlled testing. The current slice also adds
+center are available for controlled testing. The operational dashboard now
+surfaces live attendance, approval counts, site readiness, and recent
+notifications with partial-failure recovery. The current slice also adds
 append-only attendance-correction requests and independent manager decisions.
 Missing-punch entry, external notification delivery, entitlement calculations,
 multi-level routing, payroll effects, production identity, and cloud deployment
@@ -104,8 +107,10 @@ remain governed roadmap work. See the
   exceptions, corrections, and essential reporting
 - **Workforce workflows (in progress):** leave submission, human approval, and
   in-app notifications plus auditable attendance corrections, followed by
+  effective-dated schedules and policy, explainable exception calculation,
   missing-punch entry, overtime, entitlements, external channels, payroll,
-  public APIs, and signed webhooks
+  public APIs, and signed webhooks. See the
+  [Phase 3B public plan](docs/phase-3b-plan.md)
 - **Governed devices:** registered-device integrity, kiosks, and terminals
 - **Optional biometrics:** privacy-approved liveness and face workflows
 - **Operational intelligence:** explainable anomaly review and forecasting

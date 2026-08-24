@@ -12,6 +12,8 @@ accountable manager decisions.
 - Duplicate-submission protection
 - Independent decisions and auditable history
 - In-app request and decision notifications with clear unread state
+- Dashboard notification preview with unread state, deep links, and resilient
+  polling
 - Replay-safe notification creation through a transactional delivery boundary
 - Employee attendance-correction requests with independent manager review
 - Append-only correction evidence that preserves the original attendance event
@@ -29,6 +31,10 @@ payroll-integration decisions.
 
 ## Next workforce slices
 
+- Effective-dated schedules, policy simulation, and deterministic daily
+  timesheets
+- Explainable late, early-departure, missed-punch, overtime, and location
+  exceptions
 - Configurable entitlements, accrual, carry-over, holidays, and partial days
 - Missing-punch manual entry and policy-governed attendance recalculation
 - Multi-level approval routing, delegation, escalation, and substitution
