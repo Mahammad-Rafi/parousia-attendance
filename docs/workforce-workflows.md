@@ -13,6 +13,8 @@ accountable manager decisions.
 - Independent decisions and auditable history
 - In-app request and decision notifications with clear unread state
 - Replay-safe notification creation through a transactional delivery boundary
+- Employee attendance-correction requests with independent manager review
+- Append-only correction evidence that preserves the original attendance event
 - Responsive, keyboard-accessible interaction
 
 ## Governance boundary
@@ -20,13 +22,15 @@ accountable manager decisions.
 An approved request does not automatically alter payroll, attendance evidence,
 or entitlement balances in the current slice. In-app notifications contain
 workflow status only; external email, SMS, push, and webhook delivery remains
-disabled. Those effects and channels require approved HR rules,
+disabled. Approved corrections are queued for controlled recalculation and do
+not silently change payroll totals. Those effects and channels require approved HR rules,
 jurisdiction-specific policy, production identity, consent, retention, and
 payroll-integration decisions.
 
 ## Next workforce slices
 
 - Configurable entitlements, accrual, carry-over, holidays, and partial days
+- Missing-punch manual entry and policy-governed attendance recalculation
 - Multi-level approval routing, delegation, escalation, and substitution
 - Overtime requests and policy-governed calculation
 - External notification channels and calendar effects
