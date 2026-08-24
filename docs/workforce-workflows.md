@@ -1,0 +1,33 @@
+# Workforce workflows
+
+Parousia Phase 3 extends trusted attendance into employee requests and
+accountable manager decisions.
+
+## Available in the controlled pilot
+
+- Annual, sick, and unpaid leave submissions
+- Clear pending, approved, and rejected states
+- Separate employee history and manager approval views
+- Human-readable rejection explanations
+- Duplicate-submission protection
+- Independent decisions and auditable history
+- Responsive, keyboard-accessible interaction
+
+## Governance boundary
+
+An approved request does not automatically alter payroll, attendance evidence,
+or entitlement balances in the current slice. Those effects require approved
+HR rules, jurisdiction-specific policy, production identity, retention,
+notification, and payroll-integration decisions.
+
+## Next workforce slices
+
+- Configurable entitlements, accrual, carry-over, holidays, and partial days
+- Multi-level approval routing, delegation, escalation, and substitution
+- Overtime requests and policy-governed calculation
+- Notifications and calendar effects
+- Payroll-period review, locking, variance reports, and controlled exports
+- Versioned public APIs, service accounts, and signed webhook delivery
+
+The platform keeps sensitive employment decisions explainable and subject to
+authorized human review.
