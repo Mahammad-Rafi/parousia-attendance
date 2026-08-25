@@ -21,7 +21,9 @@ or automated decisions.
 ![Parousia workforce operations dashboard](docs/images/dashboard-overview.png)
 
 The preview shows the controlled pilot environment: operational metrics,
-workflow notifications, platform health, and explicit governance gates.
+workflow notifications, platform health, and explicit governance gates. The
+current Phase 3B.2 slice adds safe policy simulation and independent activation
+review without enabling timesheet or payroll effects.
 
 ## Capabilities
 
@@ -33,6 +35,8 @@ workflow notifications, platform health, and explicit governance gates.
 - Privacy-aware in-app workflow notifications with unread-state controls
 - Employee attendance-correction requests with independent human review
 - Append-only attendance evidence and auditable corrections
+- Deterministic policy simulations with human-readable rule explanations
+- Four-eyes policy activation with effective dates and self-approval prevention
 - Payroll periods, reports, exports, APIs, and signed webhooks
 - Device, kiosk, and terminal integration boundaries
 - Optional face, liveness, and ANPR workflows behind legal and privacy gates
