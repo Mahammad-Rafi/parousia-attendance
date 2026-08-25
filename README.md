@@ -89,14 +89,16 @@ retention, accuracy, and human-review requirements are approved.
 ## Current status
 
 The platform foundation and trusted-attendance pilot are complete. The product
-is correctly classified as a **Phase 3 controlled workforce pilot**: leave
+is correctly classified as a **Phase 3B schedule-foundation pilot**: leave
 submissions, manager approval queues, transparent
 decision history, idempotency, audit evidence, and an employee notification
 center are available for controlled testing. The operational dashboard now
 surfaces live attendance, approval counts, site readiness, and recent
 notifications with partial-failure recovery. The current slice also adds
-append-only attendance-correction requests and independent manager decisions.
-Missing-punch entry, external notification delivery, entitlement calculations,
+append-only attendance-correction requests, independent manager decisions,
+versioned shift templates, effective-dated employee assignments, employee
+schedule visibility, and draft-only attendance policy configuration.
+Missing-punch entry, policy activation, timesheet calculation, external notification delivery, entitlement calculations,
 multi-level routing, payroll effects, production identity, and cloud deployment
 remain governed roadmap work. See the
 [public workforce-workflow summary](docs/workforce-workflows.md).
@@ -105,9 +107,9 @@ remain governed roadmap work. See the
 
 - **Trusted attendance MVP:** mobile capture, offline queue, geofences,
   exceptions, corrections, and essential reporting
-- **Workforce workflows (in progress):** leave submission, human approval, and
-  in-app notifications plus auditable attendance corrections, followed by
-  effective-dated schedules and policy, explainable exception calculation,
+- **Workforce workflows (in progress):** leave submission, human approval,
+  in-app notifications, auditable attendance corrections, and the controlled
+  schedule foundation, followed by policy activation, explainable exception calculation,
   missing-punch entry, overtime, entitlements, external channels, payroll,
   public APIs, and signed webhooks. See the
   [Phase 3B public plan](docs/phase-3b-plan.md)

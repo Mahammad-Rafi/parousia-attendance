@@ -2,14 +2,22 @@
 
 Parousia is currently a Phase 3 controlled workforce pilot. Attendance capture,
 leave workflows, in-app notifications, and auditable correction requests are
-available for controlled testing. The next advanced slice connects that trusted
-event foundation to schedules and policy without prematurely enabling payroll
-or biometric decisions.
+available for controlled testing. The first Phase 3B slice now connects that
+trusted event foundation to schedules and draft policy configuration without
+prematurely enabling calculated exceptions, payroll, or biometric decisions.
+
+## Available for controlled testing
+
+- Immutable, versioned shift templates with weekdays, breaks, and overnight
+  shift support
+- Effective-dated employee and site assignments with database-enforced overlap
+  prevention
+- Employee self-service schedule visibility and in-app assignment notification
+- Role-scoped management workspace and tenant-scoped records
+- Versioned policy drafts that cannot activate themselves or affect payroll
 
 ## Planned capabilities
 
-- Effective-dated shift templates and employee assignments, including
-  cross-midnight schedules and explicit time zones
 - Versioned grace, break, overtime, rounding, and missed-punch policies with
   simulation before activation
 - Deterministic daily timesheets traceable to original events and policy
