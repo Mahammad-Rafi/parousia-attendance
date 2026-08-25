@@ -22,8 +22,8 @@ or automated decisions.
 
 The preview shows the controlled pilot environment: operational metrics,
 workflow notifications, platform health, and explicit governance gates. The
-current Phase 3B.2 slice adds safe policy simulation and independent activation
-review without enabling timesheet or payroll effects.
+current Phase 3C.2 slice adds governed professional profiles and transparent
+record completeness without enabling employee performance scoring.
 
 ## Capabilities
 
@@ -40,6 +40,8 @@ review without enabling timesheet or payroll effects.
 - Executive workforce signals with explainable, advisory-only recommendations
 - Transparent data-readiness gates that prevent unsupported productivity,
   absence, overtime, or payroll claims
+- Governed people profiles with skills, certifications, training, projects,
+  work history, privacy-filtered attendance evidence, and transparent completeness
 - Payroll periods, reports, exports, APIs, and signed webhooks
 - Device, kiosk, and terminal integration boundaries
 - Optional face, liveness, and ANPR workflows behind legal and privacy gates
