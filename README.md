@@ -37,6 +37,9 @@ review without enabling timesheet or payroll effects.
 - Append-only attendance evidence and auditable corrections
 - Deterministic policy simulations with human-readable rule explanations
 - Four-eyes policy activation with effective dates and self-approval prevention
+- Executive workforce signals with explainable, advisory-only recommendations
+- Transparent data-readiness gates that prevent unsupported productivity,
+  absence, overtime, or payroll claims
 - Payroll periods, reports, exports, APIs, and signed webhooks
 - Device, kiosk, and terminal integration boundaries
 - Optional face, liveness, and ANPR workflows behind legal and privacy gates
