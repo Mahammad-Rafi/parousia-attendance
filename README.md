@@ -20,8 +20,10 @@ or automated decisions.
 
 ![Parousia workforce operations dashboard](docs/images/dashboard-overview.png)
 
-The preview shows the controlled pilot environment: launch readiness,
-operational metrics, platform health, and explicit governance gates.
+The preview shows the controlled pilot environment: operational metrics,
+workflow notifications, platform health, and explicit governance gates. The
+current Phase 3B.2 slice adds safe policy simulation and independent activation
+review without enabling timesheet or payroll effects.
 
 ## Capabilities
 
@@ -29,7 +31,12 @@ operational metrics, platform health, and explicit governance gates.
 - Offline-capable mobile attendance with synchronization safeguards
 - Sites, geofences, schedules, policies, grace periods, and exceptions
 - Live manager visibility and approval workflows
+- Employee leave requests with transparent status history and human decisions
+- Privacy-aware in-app workflow notifications with unread-state controls
+- Employee attendance-correction requests with independent human review
 - Append-only attendance evidence and auditable corrections
+- Deterministic policy simulations with human-readable rule explanations
+- Four-eyes policy activation with effective dates and self-approval prevention
 - Payroll periods, reports, exports, APIs, and signed webhooks
 - Device, kiosk, and terminal integration boundaries
 - Optional face, liveness, and ANPR workflows behind legal and privacy gates
@@ -85,17 +92,31 @@ retention, accuracy, and human-review requirements are approved.
 
 ## Current status
 
-The platform foundation and controlled local pilot environment are complete.
-Core web, API, database, health, and idempotent attendance-event paths have been
-validated. Production identity, policy approval, mobile workflows, and cloud
-deployment remain staged roadmap work.
+The platform foundation and trusted-attendance pilot are complete. The product
+is correctly classified as a **Phase 3B schedule-foundation pilot**: leave
+submissions, manager approval queues, transparent
+decision history, idempotency, audit evidence, and an employee notification
+center are available for controlled testing. The operational dashboard now
+surfaces live attendance, approval counts, site readiness, and recent
+notifications with partial-failure recovery. The current slice also adds
+append-only attendance-correction requests, independent manager decisions,
+versioned shift templates, effective-dated employee assignments, employee
+schedule visibility, and draft-only attendance policy configuration.
+Missing-punch entry, policy activation, timesheet calculation, external notification delivery, entitlement calculations,
+multi-level routing, payroll effects, production identity, and cloud deployment
+remain governed roadmap work. See the
+[public workforce-workflow summary](docs/workforce-workflows.md).
 
 ## Roadmap
 
 - **Trusted attendance MVP:** mobile capture, offline queue, geofences,
   exceptions, corrections, and essential reporting
-- **Workforce workflows:** leave, overtime, approvals, notifications, payroll,
-  public APIs, and signed webhooks
+- **Workforce workflows (in progress):** leave submission, human approval,
+  in-app notifications, auditable attendance corrections, and the controlled
+  schedule foundation, followed by policy activation, explainable exception calculation,
+  missing-punch entry, overtime, entitlements, external channels, payroll,
+  public APIs, and signed webhooks. See the
+  [Phase 3B public plan](docs/phase-3b-plan.md)
 - **Governed devices:** registered-device integrity, kiosks, and terminals
 - **Optional biometrics:** privacy-approved liveness and face workflows
 - **Operational intelligence:** explainable anomaly review and forecasting
