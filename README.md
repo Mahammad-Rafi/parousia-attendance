@@ -22,8 +22,8 @@ or automated decisions.
 
 The preview shows the controlled pilot environment: operational metrics,
 workflow notifications, platform health, and explicit governance gates. The
-current Phase 3C.2 slice adds governed professional profiles and transparent
-record completeness without enabling employee performance scoring.
+current Phase 3D.1 slice adds accountable multi-level approval orchestration
+without enabling autonomous employment or payroll decisions.
 
 ## Capabilities
 
@@ -37,6 +37,9 @@ record completeness without enabling employee performance scoring.
 - Append-only attendance evidence and auditable corrections
 - Deterministic policy simulations with human-readable rule explanations
 - Four-eyes policy activation with effective dates and self-approval prevention
+- Configurable multi-level approval routes with task ownership and SLA visibility
+- Time-bounded delegation and non-decisional escalation
+- Four-eyes approval separation with append-only decision evidence
 - Executive workforce signals with explainable, advisory-only recommendations
 - Transparent data-readiness gates that prevent unsupported productivity,
   absence, overtime, or payroll claims
@@ -98,7 +101,7 @@ retention, accuracy, and human-review requirements are approved.
 ## Current status
 
 The platform foundation and trusted-attendance pilot are complete. The product
-is correctly classified as a **Phase 3B schedule-foundation pilot**: leave
+is correctly classified as a **Phase 3D.1 smart-approval pilot**: leave
 submissions, manager approval queues, transparent
 decision history, idempotency, audit evidence, and an employee notification
 center are available for controlled testing. The operational dashboard now
@@ -106,11 +109,15 @@ surfaces live attendance, approval counts, site readiness, and recent
 notifications with partial-failure recovery. The current slice also adds
 append-only attendance-correction requests, independent manager decisions,
 versioned shift templates, effective-dated employee assignments, employee
-schedule visibility, and draft-only attendance policy configuration.
-Missing-punch entry, policy activation, timesheet calculation, external notification delivery, entitlement calculations,
-multi-level routing, payroll effects, production identity, and cloud deployment
+schedule visibility, governed people profiles, and policy controls. Phase 3D.1
+adds serial approval levels, human task ownership, SLA visibility, bounded
+delegation, manual escalation, four-eyes separation, notifications, and
+append-only evidence. Missing-punch entry, source-specific orchestration
+adapters, timesheet calculation, external notification delivery, entitlement calculations,
+payroll effects, production identity, and cloud deployment
 remain governed roadmap work. See the
-[public workforce-workflow summary](docs/workforce-workflows.md).
+[public workforce-workflow summary](docs/workforce-workflows.md) and
+[smart-approval overview](docs/smart-approval-orchestration.md).
 
 ## Roadmap
 
@@ -118,7 +125,8 @@ remain governed roadmap work. See the
   exceptions, corrections, and essential reporting
 - **Workforce workflows (in progress):** leave submission, human approval,
   in-app notifications, auditable attendance corrections, and the controlled
-  schedule foundation, followed by policy activation, explainable exception calculation,
+  schedule foundation, policy activation, governed people profiles, and smart
+  approval orchestration, followed by explainable exception calculation,
   missing-punch entry, overtime, entitlements, external channels, payroll,
   public APIs, and signed webhooks. See the
   [Phase 3B public plan](docs/phase-3b-plan.md)

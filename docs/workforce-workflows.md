@@ -18,6 +18,11 @@ accountable manager decisions.
 - Employee attendance-correction requests with independent manager review
 - Append-only correction evidence that preserves the original attendance event
 - Responsive, keyboard-accessible interaction
+- Configurable serial approval levels for controlled workforce use cases
+- Role- and identity-scoped human task ownership with SLA visibility
+- Time-bounded delegation and explicit, non-decisional escalation
+- Self-approval prevention and four-eyes separation across approval levels
+- Append-only approval and escalation evidence
 
 ## Governance boundary
 
@@ -37,7 +42,8 @@ payroll-integration decisions.
   exceptions
 - Configurable entitlements, accrual, carry-over, holidays, and partial days
 - Missing-punch manual entry and policy-governed attendance recalculation
-- Multi-level approval routing, delegation, escalation, and substitution
+- Source-specific adapters that migrate proven single-step flows into governed
+  multi-level routes without rewriting historical evidence
 - Overtime requests and policy-governed calculation
 - External notification channels and calendar effects
 - Payroll-period review, locking, variance reports, and controlled exports
