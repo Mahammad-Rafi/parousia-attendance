@@ -16,6 +16,9 @@ enterprise integrations, and optional intelligence processing.
   authorization.
 - Workforce requests keep current status separate from durable decision and
   audit history, preserving who decided what and when.
+- Approval orchestration separates versioned route definitions, active cases,
+  accountable human tasks, append-only decisions, bounded delegations, and
+  escalation evidence.
 - Mobile and edge workflows tolerate temporary disconnection and reconcile
   safely.
 
