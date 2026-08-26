@@ -22,7 +22,7 @@ or automated decisions.
 
 The preview shows the controlled pilot environment: operational metrics,
 workflow notifications, platform health, and explicit governance gates. The
-current Phase 3D.2 slice connects source requests to accountable approval routes
+latest Phase 3E release completes the workforce-operations application boundary
 without enabling autonomous employment or payroll decisions.
 
 ## Capabilities
@@ -103,44 +103,39 @@ retention, accuracy, and human-review requirements are approved.
 
 ## Current status
 
-The platform foundation and trusted-attendance pilot are complete. The product
-is correctly classified as a **Phase 3D.2 unified-workflow pilot**: leave
-submissions, manager approval queues, transparent
-decision history, idempotency, audit evidence, and an employee notification
-center are available for controlled testing. The operational dashboard now
-surfaces live attendance, approval counts, site readiness, and recent
-notifications with partial-failure recovery. The current slice also adds
-append-only attendance-correction requests, independent manager decisions,
-versioned shift templates, effective-dated employee assignments, employee
-schedule visibility, governed people profiles, and policy controls. Phase 3D.1
-adds serial approval levels, human task ownership, SLA visibility, bounded
-delegation, manual escalation, four-eyes separation, notifications, and
-append-only evidence. Phase 3D.2 adds governed source adapters, duplicate-decision
-protection, transactional source synchronization, and decision-free SLA reminders.
-Missing-punch entry, timesheet calculation, external notification delivery, entitlement calculations,
-payroll effects, production identity, and cloud deployment
-remain governed roadmap work. See the
+The platform foundation, trusted-attendance pilot, and **Phase 3E workforce
+operations application boundary** are complete for controlled testing. Phase 3
+now covers leave, corrections, schedules, policy versions, notifications,
+governed people profiles, reusable approval routes, missing-punch recovery,
+overtime, entitlement balances, accepted-evidence timesheets, payroll-period
+locking, integrity exports, scoped service accounts, a read-only public API, and
+signed webhook outbox evidence. Four-eyes decisions remain human controlled,
+unresolved punches block payroll locks, and payroll posting remains disabled.
+
+Production identity, approved outbound delivery workers, scale and security
+certification, recovery exercises, and cloud migration remain later production
+gates. See the
 [public workforce-workflow summary](docs/workforce-workflows.md) and
 [smart-approval overview](docs/smart-approval-orchestration.md) and the
-[unified workflow integration summary](docs/unified-workflow-integration.md).
+[unified workflow integration summary](docs/unified-workflow-integration.md), and
+[workforce operations completion summary](docs/workforce-operations-completion.md).
 
 ## Roadmap
 
 - **Trusted attendance MVP:** mobile capture, offline queue, geofences,
   exceptions, corrections, and essential reporting
-- **Workforce workflows (in progress):** leave submission, human approval,
-  in-app notifications, auditable attendance corrections, and the controlled
-  schedule foundation, policy activation, governed people profiles, and smart
-  approval orchestration and unified source integration, followed by explainable exception calculation,
-  missing-punch entry, overtime, entitlements, external channels, payroll,
-  public APIs, and signed webhooks. See the
+- **Workforce workflows (Phase 3 complete for controlled testing):** leave,
+  overtime, missing-punch recovery, entitlements, notifications, auditable
+  corrections, schedules, policy activation, governed people profiles,
+  multi-level approvals, timesheet preparation, payroll locks and exports,
+  scoped APIs, and signed webhook evidence. See the
   [Phase 3B public plan](docs/phase-3b-plan.md)
 - **Governed devices:** registered-device integrity, kiosks, and terminals
 - **Optional biometrics:** privacy-approved liveness and face workflows
 - **Operational intelligence:** explainable anomaly review and forecasting
 - **Smart campus:** visitors, parking, mustering, facilities, and digital twin
-- **Cloud readiness:** performance, disaster recovery, security, and migration
-  rehearsal
+- **Production and cloud readiness:** approved outbound workers, identity,
+  performance, disaster recovery, security, and migration rehearsal
 
 ## Privacy and responsible automation
 
