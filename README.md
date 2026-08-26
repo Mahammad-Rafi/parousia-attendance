@@ -52,6 +52,8 @@ without enabling autonomous employment or payroll decisions.
   work history, privacy-filtered attendance evidence, and transparent completeness
 - Payroll periods, reports, exports, APIs, and signed webhooks
 - Device, kiosk, and terminal integration boundaries
+- Registered-device enrollment, human trust decisions, authenticated heartbeat
+  health, and irreversible credential revocation
 - Optional face, liveness, and ANPR workflows behind legal and privacy gates
 - Visitor, parking, emergency mustering, facility, and smart-campus extensions
 - Explainable anomaly review and policy simulation with human authorization
@@ -116,7 +118,8 @@ unresolved punches block payroll locks, and payroll posting remains disabled.
 The current interface release adds a polished responsive application shell and
 complete mobile navigation without changing attendance or approval evidence.
 
-Production identity, approved outbound delivery workers, scale and security
+Phase 4A device trust is now available for controlled testing with biometric
+processing still disabled. Production identity, approved outbound delivery workers, scale and security
 certification, recovery exercises, and cloud migration remain later production
 gates. See the
 [public workforce-workflow summary](docs/workforce-workflows.md) and
@@ -137,6 +140,8 @@ the public-facing accessibility and responsive-design principles.
   scoped APIs, and signed webhook evidence. See the
   [Phase 3B public plan](docs/phase-3b-plan.md)
 - **Governed devices:** registered-device integrity, kiosks, and terminals
+  with one-time credentials, human trust control, heartbeat health, and
+  revocation. See the [device trust summary](docs/device-trust-foundation.md)
 - **Optional biometrics:** privacy-approved liveness and face workflows
 - **Operational intelligence:** explainable anomaly review and forecasting
 - **Smart campus:** visitors, parking, mustering, facilities, and digital twin
