@@ -31,6 +31,8 @@ without enabling autonomous employment or payroll decisions.
 - Offline-capable mobile attendance with synchronization safeguards
 - Sites, geofences, schedules, policies, grace periods, and exceptions
 - Live manager visibility and approval workflows
+- Professional adaptive navigation for desktop, phone, and landscape use, with
+  labelled destinations, visible focus, safe-area spacing, and keyboard access
 - Employee leave requests with transparent status history and human decisions
 - Privacy-aware in-app workflow notifications with unread-state controls
 - Employee attendance-correction requests with independent human review
@@ -111,6 +113,8 @@ overtime, entitlement balances, accepted-evidence timesheets, payroll-period
 locking, integrity exports, scoped service accounts, a read-only public API, and
 signed webhook outbox evidence. Four-eyes decisions remain human controlled,
 unresolved punches block payroll locks, and payroll posting remains disabled.
+The current interface release adds a polished responsive application shell and
+complete mobile navigation without changing attendance or approval evidence.
 
 Production identity, approved outbound delivery workers, scale and security
 certification, recovery exercises, and cloud migration remain later production
@@ -119,6 +123,8 @@ gates. See the
 [smart-approval overview](docs/smart-approval-orchestration.md) and the
 [unified workflow integration summary](docs/unified-workflow-integration.md), and
 [workforce operations completion summary](docs/workforce-operations-completion.md).
+The [professional interface summary](docs/professional-interface.md) documents
+the public-facing accessibility and responsive-design principles.
 
 ## Roadmap
 
