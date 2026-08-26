@@ -22,7 +22,7 @@ or automated decisions.
 
 The preview shows the controlled pilot environment: operational metrics,
 workflow notifications, platform health, and explicit governance gates. The
-current Phase 3D.1 slice adds accountable multi-level approval orchestration
+current Phase 3D.2 slice connects source requests to accountable approval routes
 without enabling autonomous employment or payroll decisions.
 
 ## Capabilities
@@ -40,6 +40,9 @@ without enabling autonomous employment or payroll decisions.
 - Configurable multi-level approval routes with task ownership and SLA visibility
 - Time-bounded delegation and non-decisional escalation
 - Four-eyes approval separation with append-only decision evidence
+- Unified leave, attendance-correction, and policy-review route intake
+- Transactional synchronization from final human decisions to source workflows
+- Deduplicated SLA reminders that cannot make decisions
 - Executive workforce signals with explainable, advisory-only recommendations
 - Transparent data-readiness gates that prevent unsupported productivity,
   absence, overtime, or payroll claims
@@ -101,7 +104,7 @@ retention, accuracy, and human-review requirements are approved.
 ## Current status
 
 The platform foundation and trusted-attendance pilot are complete. The product
-is correctly classified as a **Phase 3D.1 smart-approval pilot**: leave
+is correctly classified as a **Phase 3D.2 unified-workflow pilot**: leave
 submissions, manager approval queues, transparent
 decision history, idempotency, audit evidence, and an employee notification
 center are available for controlled testing. The operational dashboard now
@@ -112,12 +115,14 @@ versioned shift templates, effective-dated employee assignments, employee
 schedule visibility, governed people profiles, and policy controls. Phase 3D.1
 adds serial approval levels, human task ownership, SLA visibility, bounded
 delegation, manual escalation, four-eyes separation, notifications, and
-append-only evidence. Missing-punch entry, source-specific orchestration
-adapters, timesheet calculation, external notification delivery, entitlement calculations,
+append-only evidence. Phase 3D.2 adds governed source adapters, duplicate-decision
+protection, transactional source synchronization, and decision-free SLA reminders.
+Missing-punch entry, timesheet calculation, external notification delivery, entitlement calculations,
 payroll effects, production identity, and cloud deployment
 remain governed roadmap work. See the
 [public workforce-workflow summary](docs/workforce-workflows.md) and
-[smart-approval overview](docs/smart-approval-orchestration.md).
+[smart-approval overview](docs/smart-approval-orchestration.md) and the
+[unified workflow integration summary](docs/unified-workflow-integration.md).
 
 ## Roadmap
 
@@ -126,7 +131,7 @@ remain governed roadmap work. See the
 - **Workforce workflows (in progress):** leave submission, human approval,
   in-app notifications, auditable attendance corrections, and the controlled
   schedule foundation, policy activation, governed people profiles, and smart
-  approval orchestration, followed by explainable exception calculation,
+  approval orchestration and unified source integration, followed by explainable exception calculation,
   missing-punch entry, overtime, entitlements, external channels, payroll,
   public APIs, and signed webhooks. See the
   [Phase 3B public plan](docs/phase-3b-plan.md)
